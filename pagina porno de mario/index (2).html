@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="rating" content="adult">
+  <title>PornoMarito</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="bloqueado">
+
+  <div id="aviso-edad" role="dialog" aria-modal="true" aria-labelledby="aviso-titulo">
+    <div class="caja">
+      <h2 id="aviso-titulo">Contenido para adultos</h2>
+      <p>Este sitio es solo para mayores de 18 años.</p>
+      <button id="entrar">Soy mayor de 18</button>
+      <a href="https://www.google.com">Salir</a>
+    </div>
+  </div>
+
+  <div id="sitio" inert>
+    <header>
+      <h1>Porno<span>Marito</span></h1>
+      <nav>
+        <a href="#galeria">Galería</a>
+        <a href="#legal">Aviso legal</a>
+      </nav>
+    </header>
+
+    <main id="galeria">
+      <!-- PON TUS FOTOS AQUÍ: cambia el nombre dentro de src -->
+      <button class="foto"><img src="fotos/images (1).jpg" alt="Foto 1"></button>
+      <button class="foto"><img src="fotos/images.jpg" alt="Foto 2"></button>
+      <button class="foto"><img src="fotos/foto3.jpg" alt="Foto 3"></button>
+      <button class="foto"><img src="fotos/foto4.jpg" alt="Foto 4"></button>
+      <button class="foto"><img src="fotos/foto5.jpg" alt="Foto 5"></button>
+      <button class="foto"><img src="fotos/foto6.jpg" alt="Foto 6"></button>
+    </main>
+
+    <footer id="legal">
+      <p>Todas las personas que aparecen son mayores de 18 años y autorizaron la publicación.</p>
+      <p>Para pedir que se retire una imagen: <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a></p>
+    </footer>
+  </div>
+
+  <div id="visor" hidden>
+    <button id="cerrar" aria-label="Cerrar">✕</button>
+    <img id="foto-grande" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
